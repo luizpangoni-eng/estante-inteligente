@@ -28,8 +28,8 @@ Acesse http://localhost:8000/docs para a documentação Swagger e teste interati
 Pré-requisitos: Python 3.12 e Git. Na raiz do projeto, em Linux/macOS:
 
 ```sh
-./scripts/install.sh
-./scripts/run.sh
+sh scripts/install.sh
+sh scripts/run.sh
 ```
 
 Alternativa manual: `python -m venv .venv`, ative o ambiente (`source .venv/bin/activate` ou `.venv\Scripts\activate` no Windows), execute `python -m pip install -r requirements-dev.txt` e `python -m uvicorn app.main:app --port 8000`. O banco local fica em `storage/recommender.db`. A variável `DB_PATH` permite mudar esse caminho.
